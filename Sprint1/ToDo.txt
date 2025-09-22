@@ -1,0 +1,14 @@
+Framework 
+    FrontServlet
+    associe a un url 
+    mamoaka .jar
+
+Test
+    tout le reste du code 
+    le .jar du framework 
+    mamoaka .war reefa deployena 
+    tomcat 
+    web 
+
+Rq 
+    spring MVC 
