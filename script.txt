@@ -1,0 +1,9 @@
+je voudrai creer un framework 
+voici la demarche j ai besoin 2 reprtoires de travail pour le faire 
+l un le framework a creer et l autre est test du framework 
+dans le framework nous devons d abord creer un servlet que je vais nommer FrontServlet 
+ce FrontServlet va etre associe a "/" un url qu on envoie dans jar puis inclure dans le test a deployer vers tomcat .
+le test possede web.xml ou nous allons declarer le servlet c a d q le test va dirigier vers le FrontServlet 
+pour resumer ce sprint1 c est pour afficher le url pattern 
+apres cela le code source doit etre remis dans git c a d on pull request ce sprint 1 donc je compte sur toi pour ma aider 
+j ai aussi un probleme sur mon tomcat donc j aimerai le reinstaller et je ne sais pas quelle version java j utilise 
