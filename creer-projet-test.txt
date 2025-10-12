@@ -1,0 +1,6 @@
+Crée le deuxième dossier :
+
+mkdir test_framework
+cd test_framework
+mkdir -p src/main/webapp/WEB-INF
+

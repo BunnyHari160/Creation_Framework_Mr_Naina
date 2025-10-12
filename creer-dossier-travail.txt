@@ -1,0 +1,10 @@
+Crée ton premier dossier de travail
+
+mkdir framework
+cd framework
+
+Puis crée la structure Maven de base :
+
+mkdir -p src/main/java/com/framework/core
+mkdir -p src/main/resources
+
